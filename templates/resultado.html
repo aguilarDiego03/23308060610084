@@ -1,0 +1,20 @@
+{%extends "base.html"%}
+{%block contenido%}
+
+<body>
+    <h1>Resultado </h1>
+
+    <p>Alimento: {{ nombre }}</p>
+    <p>Calorías totales: {{ total }}</p>
+    <p>Clasificación principal: {{ clasificacion }}</p>
+    <p>Grasas: {{ grasas }}</p>
+    <p>Calorías totales: {{ proteinas}}</p>
+    <p>Calorías totales: {{ carbohidratos }}</p>
+
+    <br>
+    <a href="{{ url_for('index') }}">Volver al inicio</a>
+</body>
+
+
+{%endblock%}
+
